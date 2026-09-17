@@ -1,56 +1,21 @@
-# 👋 Hi, I'm Ali Alzahrani
+# Hi, I'm Ali 👋
 
-### 💻 Computer Science Student | Data Science | Artificial Intelligence | Web Development
+🎓 Computer Science Student
+📊 Aspiring Data Analyst
+🤖 Exploring Artificial Intelligence & Data Science
 
-I'm a Computer Science student passionate about Data Science, Artificial Intelligence, and Web Development.  
-I enjoy learning new technologies and building useful projects.
+I'm currently building my skills in the field of Data & AI, starting with Data Analysis and expanding my knowledge toward Artificial Intelligence.
 
----
+🚀 My current focus:
 
-## 👨‍💻 About Me
+* Data Analysis
+* Python
+* SQL
+* R
+* Data & Visualization
+* Artificial Intelligence
+* Data Science
 
-- 🎓 Computer Science Student
-- 📊 Interested in Data Science
-- 🤖 Interested in Artificial Intelligence
-- 🌐 Interested in Web Development
-- 💡 Always learning and building new projects
+📚 Currently learning and developing my technical skills through practical projects and continuous learning.
 
----
-
-## 🛠️ Skills
-
-### Programming Languages
-- 🐍 Python
-- ☕ Java
-- 🟨 JavaScript
-
-### Web Development
-- 🌐 HTML
-- 🎨 CSS
-- 🟨 JavaScript
-
-### Data & AI
-- 🗄️ SQL
-- 📊 Data Science
-- 🤖 Artificial Intelligence
-
-### Tools
-- 🔧 Git
-- 🐙 GitHub
-
----
-
-## 📂 Featured Projects
-
-🚧 Projects coming soon...
-
----
-
-## 🔗 Connect With Me
-
-- 💼 LinkedIn: [My LinkedIn](https://www.linkedin.com/in/ali-alzahrani7)
-- 📧 Email: alialzahrani3100@gmail.com
-
----
-
-⭐ Thanks for visiting my profile!
+> "Learning today, building tomorrow." ✨
